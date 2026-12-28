@@ -1,0 +1,5 @@
+# Macos
+.DS_Store
+
+# Dependency: stm32-ws2812
+stm32-ws2812/

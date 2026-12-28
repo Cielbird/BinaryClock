@@ -1,0 +1,11 @@
+../Core/Src/bin_clock.c:37:6:BIN_CLOCK_init	1
+../Core/Src/bin_clock.c:42:6:set_led	3
+../Core/Src/bin_clock.c:56:6:BIN_CLOCK_read_time	3
+../Core/Src/bin_clock.c:101:6:update_bit	6
+../Core/Src/bin_clock.c:119:6:BIN_CLOCK_refresh_colors	1
+../Core/Src/bin_clock.c:127:6:BIN_CLOCK_flash_selected_row	5
+../Core/Src/bin_clock.c:140:6:BIN_CLOCK_update_leds	5
+../Core/Src/bin_clock.c:215:7:step_led	8
+../Core/Src/bin_clock.c:202:6:BIN_CLOCK_startup_animation	3
+../Core/Src/bin_clock.c:252:6:HAL_TIM_PWM_PulseFinishedHalfCpltCallback	2
+../Core/Src/bin_clock.c:260:6:HAL_TIM_PWM_PulseFinishedCallback	2

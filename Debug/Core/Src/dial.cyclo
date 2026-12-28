@@ -1,0 +1,4 @@
+../Core/Src/dial.c:19:6:DIAL_init	1
+../Core/Src/dial.c:23:11:DIAL_get_mode	1
+../Core/Src/dial.c:27:6:DIAL_update	12
+../Core/Src/dial.c:83:6:DIAL_handle_button_isr	1
